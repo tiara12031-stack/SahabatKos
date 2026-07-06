@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#754B4D">
+  <title>SahabatKos — Navigasi Hidup Rantau Tanpa Ribet</title>
+  <meta name="description"
+    content="Platform manajemen produktivitas, keuangan bulanan, dan kesehatan mental anak rantau & anak kos di Indonesia.">
+  <meta name="keywords" content="anak kos, produktivitas, keuangan, kesehatan mental, aplikasi manajemen">
+  <meta name="author" content="SahabatKos">
+  <meta property="og:title" content="SahabatKos — Navigasi Hidup Rantau Tanpa Ribet">
+  <meta property="og:description" content="Platform manajemen produktivitas, keuangan bulanan, dan kesehatan mental anak rantau & anak kos di Indonesia.">
+  <meta property="og:type" content="website">
+
+  <!-- DNS Prefetch dan Preconnect untuk CDN -->
+  <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            plum: '#754B4D',
+            copper: '#A86A65',
+            teal: '#5F8A82',
+            cream: '#FDFBF7',
+            dusty: '#AB8882',
+            rosewater: '#D8A694',
+            chinadoll: '#E0CBB9',
+            brand: {
+              plum: '#754B4D',
+              plum: '#754B4D',
+              copper: '#A86A65',
+              teal: '#5F8A82',
+              cream: '#FDFBF7',
+              dusty: '#AB8882',
+              rosewater: '#D8A694',
+              slate: '#3B2324',
+              offwhite: '#FDFBF7',
+            },
+            dusty: {
+              50: '#F5EEEC',
+              100: '#E8D8D4',
+              200: '#DCC1BA',
+              300: '#D0ABA0',
+              400: '#C49586',
+              500: '#B88070',
+              600: '#AB8882',
+              700: '#8F6F69',
+              800: '#735650',
+              900: '#301C1D',
+              950: '#1D1011',
+            },
+            teal: {
+              50: '#F4F8F7',
+              100: '#E6EFEA',
+              200: '#CFDDD9',
+              300: '#AFC8C2',
+              400: '#86B0A9',
+              500: '#5F8A82',
+              600: '#4B6F6A',
+              700: '#3E5754',
+              800: '#314844',
+              900: '#223432',
+            },
+            slate: {
+              50: '#FDFBF7',
+              100: '#F5EFEB',
+              200: '#EADCD0',
+              300: '#DBC7B8',
+              400: '#AB9484',
+              500: '#8C7365',
+              600: '#6E5549',
+              700: '#5A4338',
+              800: '#3B2324',
+              900: '#2C1A1B',
+              950: '#1B0E0F',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- FontAwesome Icons - Preload untuk performance -->
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS Stylesheet - Preload untuk LCP optimization -->
+  <link rel="preload" as="style" href="styles.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- Skip to Main Content Link untuk Accessibility -->
+  <a href="#main-content" class="sr-only focus:not-sr-only absolute top-2 left-2 bg-brand-dusty text-white px-4 py-2 rounded z-[101]">Lewati ke Konten Utama</a>
+
+  <!-- =========================================================
+       LANDING PAGE VIEW
+       ========================================================= -->
+  <div id="landing-page" class="w-full">
+
+    <!-- 7. Navbar Section -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 transition-all duration-300" aria-label="Navigasi Utama">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center">
+            <a href="#" class="text-xl font-extrabold text-brand-dusty tracking-tight flex items-center gap-2" aria-label="SahabatKos - Beranda">
+              <i class="fas fa-home" aria-hidden="true"></i> SahabatKos
+            </a>
+          </div>
+
+          <!-- Desktop Nav Menu -->
+          <div class="hidden md:flex space-x-8 text-sm font-semibold text-slate-600">
+            <a href="#" class="hover:text-brand-dusty transition-colors">Beranda</a>
+            <a href="#about" class="hover:text-brand-dusty transition-colors">Tentang Kami</a>
+            <a href="#fitur" class="hover:text-brand-dusty transition-colors">Fitur Utama</a>
+            <a href="#layanan" class="hover:text-brand-dusty transition-colors">Paket Layanan</a>
+            <a href="#testimoni" class="hover:text-brand-dusty transition-colors">Testimoni</a>
+            <a href="#faq" class="hover:text-brand-dusty transition-colors">FAQ</a>
+            <a href="#hubungi-kami" class="hover:text-brand-dusty transition-colors">Hubungi Kami</a>
+          </div>
+
+          <div class="hidden md:flex items-center gap-4">
+            <button
+              class="auth-trigger text-sm font-semibold text-slate-700 hover:text-brand-dusty transition-colors">Masuk</button>
+            <button
+              class="auth-trigger px-5 py-2 bg-brand-dusty hover:bg-dusty-700 text-white rounded-full text-sm font-bold shadow-md shadow-dusty-600/10 hover:shadow-lg transition-all duration-200">Mulai
+              Gratis</button>
+          </div>
+
+          <!-- Mobile Hamburger Trigger -->
+          <div class="md:hidden">
+            <button id="mobile-menu-btn" aria-label="Buka menu navigasi" aria-expanded="false" class="text-slate-600 hover:text-brand-dusty focus:outline-none p-1">
+              <i class="fas fa-bars text-xl" aria-hidden="true"></i> Menu
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Nav Menu -->
+      <div id="mobile-menu"
+        class="hidden md:hidden bg-white/95 border-b border-slate-100 flex flex-col px-4 py-4 space-y-3 font-semibold text-slate-600">
+        <a href="#" class="hover:text-brand-dusty py-1 border-b border-slate-50">Beranda</a>
+        <a href="#about" class="hover:text-brand-dusty py-1 border-b border-slate-50">Tentang Kami</a>
+        <a href="#fitur" class="hover:text-brand-dusty py-1 border-b border-slate-50">Fitur Utama</a>
+        <a href="#layanan" class="hover:text-brand-dusty py-1 border-b border-slate-50">Paket Layanan</a>
+        <a href="#testimoni" class="hover:text-brand-dusty py-1 border-b border-slate-50">Testimoni</a>
+        <a href="#faq" class="hover:text-brand-dusty py-1 border-b border-slate-50">FAQ</a>
+        <a href="#hubungi-kami" class="hover:text-brand-dusty py-1">Hubungi Kami</a>
+        <div class="flex items-center gap-4 pt-3">
+          <button
+            class="auth-trigger w-full py-2 border border-slate-200 rounded-full text-sm font-semibold text-slate-700 hover:bg-slate-50">Masuk</button>
+          <button
+            class="auth-trigger w-full py-2 bg-brand-dusty hover:bg-dusty-700 text-white rounded-full text-sm font-bold shadow-md shadow-dusty-600/10 hover:shadow-lg transition-all">Daftar</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 8. Hero Section -->
+    <section id="main-content" role="main" class="relative overflow-hidden pt-12 pb-20 lg:pt-24 lg:pb-32"
+      style="background: linear-gradient(160deg, #FDFBF7 0%, #F5EFEB 40%, #F0E2DE 100%)">
+      <!-- Decorative blobs -->
+      <div class="absolute -top-20 -right-20 w-96 h-96 rounded-full opacity-20 blur-3xl pointer-events-none"
+        style="background: radial-gradient(circle, #D8A694, #A86A65);"></div>
+      <div class="absolute -bottom-32 -left-20 w-80 h-80 rounded-full opacity-10 blur-3xl pointer-events-none"
+        style="background: radial-gradient(circle, #754B4D, #AB8882);"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+          <div
+            class="lg:col-span-7 text-center lg:text-left transition-all duration-500 transform translate-y-0 opacity-100">
+            <span
+              class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-100/60 px-4 py-2 rounded-full mb-6 shadow-sm border border-dusty-200/60">
+              🏠 Platform Anak Kos Indonesia #1
+            </span>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
+              Taklukkan Kehidupan Rantau dengan <span
+                style="background: linear-gradient(135deg, #754B4D, #D8A694); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Lebih
+                Cerdas, Hemat, &amp; Teratur.</span>
+            </h1>
+
+            <p class="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Asisten digital terbaik untuk anak kos dan perantau di Indonesia. Kelola jadwal harian, pantau dompet agar
+              tidak jebol, dan temukan solusi anti-stres saat bosan melanda.
+            </p>
+
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <button
+                class="auth-trigger px-8 py-4 bg-brand-dusty hover:bg-dusty-700 text-white rounded-xl text-base font-bold shadow-lg shadow-dusty-600/20 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200" aria-label="Mulai aplikasi gratis">
+                Mulai Atur Hidupmu — Gratis
+              </button>
+              <a href="#fitur"
+                class="inline-flex justify-center items-center px-8 py-4 border border-slate-300 hover:border-brand-dusty bg-white text-slate-700 hover:text-brand-dusty rounded-xl text-base font-bold shadow-sm transition-all duration-200" aria-label="Lihat fitur-fitur aplikasi">
+                Lihat Demo Fitur
+              </a>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6 text-left border-t border-slate-200/60 pt-8">
+              <div class="flex gap-3 items-start p-2 rounded-xl hover:bg-white/60 transition-colors duration-200">
+                <div
+                  class="w-10 h-10 rounded-xl bg-dusty-100/80 flex items-center justify-center text-brand-dusty shrink-0 shadow-sm">
+                  <i class="fas fa-bolt-lightning text-sm" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-800 text-sm">⚡ Input Instan 3 Detik</h3>
+                  <p class="text-xs text-slate-600 mt-1">Catat tugas dan pengeluaran harian tanpa hambatan.</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start p-2 rounded-xl hover:bg-white/60 transition-colors duration-200">
+                <div
+                  class="w-10 h-10 rounded-xl bg-dusty-100/80 flex items-center justify-center text-brand-dusty shrink-0 shadow-sm">
+                  <i class="fas fa-receipt text-sm" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-800 text-sm">📉 Anti-Kanker (Kantong Kering)</h3>
+                  <p class="text-xs text-slate-600 mt-1">Peringatan otomatis sebelum budget bulananmu habis.</p>
+                </div>
+              </div>
+              <div class="flex gap-3 items-start p-2 rounded-xl hover:bg-white/60 transition-colors duration-200">
+                <div
+                  class="w-10 h-10 rounded-xl bg-dusty-100/80 flex items-center justify-center text-brand-dusty shrink-0 shadow-sm">
+                  <i class="fas fa-heart-pulse text-sm" aria-hidden="true"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-800 text-sm">🧠 Mental Health Support</h3>
+                  <p class="text-xs text-slate-600 mt-1">Rekomendasi aktivitas adaptif saat jenuh di kamar kos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative w-full flex justify-center">
+            <div
+              class="relative w-full max-w-[380px] bg-slate-900 rounded-[3rem] p-3 shadow-2xl border-4 border-slate-800 float-animation" role="img" aria-label="Mockup aplikasi SahabatKos menampilkan dasbor produktivitas">
+              <div class="absolute top-4 left-1/2 -translate-x-1/2 w-32 h-4 bg-slate-800 rounded-full z-20" aria-hidden="true"></div>
+
+              <div
+                class="w-full bg-slate-50 rounded-[2.5rem] overflow-hidden aspect-[9/18.5] text-slate-800 p-4 pt-8 flex flex-col justify-between select-none">
+                <div class="flex justify-between items-center pb-3 border-b border-slate-200">
+                  <div class="flex items-center gap-1.5">
+                    <div
+                      class="w-6 h-6 rounded-full bg-dusty-100 flex items-center justify-center text-brand-dusty">
+                      <i class="fas fa-circle-user text-[11px]" aria-hidden="true"></i>
+                    </div>
+                    <div>
+                      <h5 class="text-[9px] font-bold text-slate-900 leading-none">Hai, Andi!</h5>
+                      <span class="text-[7px] text-slate-700">Mahasiswa Rantau</span>
+                    </div>
+                  </div>
+                  <span class="text-[8px] bg-amber-100 text-amber-800 font-bold px-1.5 py-0.5 rounded-full"><i
+                      class="fas fa-fire-flip text-[7px]"></i> 5 Streak</span>
+                </div>
+
+                <div class="mt-3"
+                  style="background: linear-gradient(135deg, #754B4D, #A86A65); border-radius: 0.75rem; padding: 0.875rem; box-shadow: 0 2px 8px rgba(117,75,77,0.2);"
+                  class="text-white">
+                  <span class="text-[7px] text-white/80 font-semibold uppercase tracking-wider">Sisa Anggaran
+                    Bulanan</span>
+                  <h4 class="text-lg font-bold mt-0.5 text-white">Rp 875.000</h4>
+                  <div class="w-full bg-white/20 h-1 rounded-full mt-2 overflow-hidden">
+                    <div class="bg-white h-full w-[60%]"></div>
+                  </div>
+                  <div class="flex justify-between text-[7px] mt-1.5 text-white/80">
+                    <span>Terpakai Rp 625.000</span>
+                    <span>Batas Rp 1.500.000</span>
+                  </div>
+                </div>
+
+                <div class="mt-3 flex-1 flex flex-col justify-start">
+                  <h6 class="text-[9px] font-bold text-slate-700 uppercase tracking-wider mb-2">Tugas Hari Ini</h6>
+                  <div class="space-y-2">
+                    <div
+                      class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100 shadow-sm">
+                      <div class="flex items-center gap-2">
+                        <div
+                          class="w-3.5 h-3.5 rounded border border-brand-dusty flex items-center justify-center text-white bg-brand-dusty">
+                          <i class="fas fa-check text-[8px]"></i>
+                        </div>
+                        <span class="text-[9px] font-medium text-slate-600 line-through">Uang bulanan kosan</span>
+                      </div>
+                    </div>
+                    <div
+                      class="flex items-center justify-between p-2 bg-white rounded-lg border border-slate-100 shadow-sm">
+                      <div class="flex items-center gap-2">
+                        <div class="w-3.5 h-3.5 rounded border border-slate-300"></div>
+                        <span class="text-[9px] font-medium text-slate-700">Tugas kuliah praktikum</span>
+                      </div>
+                      <span class="text-[7px] text-red-500 bg-red-50 px-1 rounded font-bold">19.00</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-2.5 border border-slate-100 shadow-sm mb-2">
+                  <div class="flex items-start gap-2">
+                    <div class="w-7 h-7 rounded-lg bg-dusty-50 text-brand-dusty flex items-center justify-center">
+                      <i class="fas fa-mask-face text-xs"></i>
+                    </div>
+                    <div>
+                      <h6 class="text-[9px] font-bold text-slate-900">Merasa Stres / Jenuh?</h6>
+                      <p class="text-[8px] text-slate-600 leading-snug">Rekomendasi: Lakukan Teknik Box Breathing 4x4.
+                      </p>
+                    </div>
+                  </div>
+                  <button
+                    class="w-full mt-2 py-1.5 bg-slate-100 hover:bg-slate-200 text-[8px] font-bold text-slate-700 rounded-lg flex items-center justify-center gap-1">
+                    <i class="fas fa-circle-play text-[7px]"></i> Relaksasi Sekarang
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. About Section -->
+    <section id="about" class="py-16 sm:py-24 bg-white border-y border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+          <!-- Side Information -->
+          <div>
+            <span
+              class="text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-50 px-3 py-1.5 rounded-full">Tentang
+              SahabatKos</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
+              Peduli Taktis Operasional,<br class="hidden sm:inline">
+              Hadir Sebagai Support System.
+            </h2>
+            <p class="text-slate-600 mt-6 leading-relaxed">
+              SahabatKos lahir dari keresahan nyata jutaan perantau di Indonesia yang sering kali berjuang sendirian
+              menjaga keseimbangan antara produktivitas akademis/profesional dengan manajemen domestik dan kesehatan
+              mental.
+            </p>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              Kami percaya bahwa hidup mandiri di perantauan adalah fase pembentukan karakter yang krusial. SahabatKos
+              hadir untuk mengeliminasi kecemasan harian akibat manajemen hidup yang kacau, mengubah kebiasaan buruk
+              yang boros dan tidak teratur menjadi ritme hidup yang sehat dan terstruktur.
+            </p>
+          </div>
+
+          <!-- Interactive Counters (Stats Grid) -->
+          <div class="grid grid-cols-2 gap-6 sm:gap-8">
+            <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm elevate-hover">
+              <span class="text-3xl sm:text-4xl font-black text-brand-dusty flex items-center gap-1 font-mono" aria-label="Lima puluh ribu">
+                <span class="counter-val" data-target="50000">0</span>+
+              </span>
+              <h4 class="font-bold text-slate-800 text-sm mt-3">Perantau Aktif Terbantu</h4>
+              <p class="text-xs text-slate-600 mt-1">Mahasiswa & pekerja mandiri.</p>
+            </div>
+            <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm elevate-hover">
+              <span class="text-3xl sm:text-4xl font-black text-brand-dusty flex items-center gap-1 font-mono" aria-label="Satu juta dua ratus ribu">
+                <span class="counter-val" data-target="1200000">0</span>+
+              </span>
+              <h4 class="font-bold text-slate-800 text-sm mt-3">Tugas Terselesaikan</h4>
+              <p class="text-xs text-slate-600 mt-1">Menggunakan agenda cerdas kami.</p>
+            </div>
+            <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm elevate-hover">
+              <span class="text-3xl sm:text-4xl font-black text-brand-dusty flex items-center gap-1 font-mono" aria-label="Empat juta lima ratus ribu">
+                Rp <span class="counter-val" data-target="4500000">0</span>+
+              </span>
+              <h4 class="font-bold text-slate-800 text-sm mt-3">Anggaran Dihemat</h4>
+              <p class="text-xs text-slate-600 mt-1">Terlacak via Kost Financial Ledger.</p>
+            </div>
+            <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 shadow-sm elevate-hover">
+              <span class="text-3xl sm:text-4xl font-black text-brand-dusty flex items-center gap-1 font-mono" aria-label="Lima dari lima">
+                <span class="counter-val" data-target="5">0</span>/5
+              </span>
+              <h4 class="font-bold text-slate-800 text-sm mt-3">Rating Kepuasan</h4>
+              <p class="text-xs text-slate-600 mt-1">Oleh anak kos di Indonesia.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Services / Features Section -->
+    <section id="fitur" class="py-16 sm:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-3xl mx-auto">
+          <span
+            class="text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-50 px-3 py-1.5 rounded-full">Fitur
+            Unggulan</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
+            Ekosistem Produktivitas & Gaya Hidup Anak Rantau
+          </h2>
+          <p class="text-slate-600 mt-4">
+            Satukan fungsionalitas 3 aplikasi ke dalam 1 dasbor minimalis terintegrasi untuk menghemat daya perangkat
+            dan fokus hidup Anda.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12 sm:mt-16">
+
+          <!-- Card 1 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center mb-5" aria-hidden="true">
+                <i class="fas fa-list-check text-xl"></i>
+              </div>
+              <h3 class="font-bold text-slate-900 text-lg">Smart Quick-Add To-Do</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Sistem pencatatan tugas pintar yang mendeteksi kata kunci tenggat waktu secara otomatis (NLP) seperti
+                "tugas lusa jam 8 malam" ala Todoist.
+              </p>
+            </div>
+            <button
+              class="auth-trigger text-brand-dusty text-sm font-bold text-left mt-6 hover:text-dusty-700 inline-flex items-center gap-1.5 group">
+              Pelajari To-Do <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center mb-5" aria-hidden="true">
+                <i class="fas fa-calculator text-xl"></i>
+              </div>
+              <h3 class="font-bold text-slate-900 text-lg">Kost Financial Ledger</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Buku kas digital praktis pencatat pengeluaran berdasarkan kategori esensial kos-kosan dengan grafik
+                visualisasi & kalkulator sisa saldo real-time.
+              </p>
+            </div>
+            <button
+              class="auth-trigger text-brand-dusty text-sm font-bold text-left mt-6 hover:text-dusty-700 inline-flex items-center gap-1.5 group">
+              Mulai Catat Finansial <i
+                class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center mb-5" aria-hidden="true">
+                <i class="fas fa-heart-pulse text-xl"></i>
+              </div>
+              <h3 class="font-bold text-slate-900 text-lg">Anti-Stres Routine Generator</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Rekomendasi aktivitas mental restoratif terkurasi divalidasi psikologi ketika Anda memilih kondisi mood
+                "Stres", "Bosan", atau "Homesick".
+              </p>
+            </div>
+            <button
+              class="auth-trigger text-brand-dusty text-sm font-bold text-left mt-6 hover:text-dusty-700 inline-flex items-center gap-1.5 group">
+              Coba Generator Mood <i
+                class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center mb-5" aria-hidden="true">
+                <i class="fas fa-utensils text-xl"></i>
+              </div>
+              <h3 class="font-bold text-slate-900 text-lg">Kuliner Hemat Planner</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Perencana menu makan sehat mingguan terjangkau yang dikurasi khusus untuk menyesuaikan sisa kas bulanan
+                dengan estimasi biaya terendah.
+              </p>
+            </div>
+            <button
+              class="auth-trigger text-brand-dusty text-sm font-bold text-left mt-6 hover:text-dusty-700 inline-flex items-center gap-1.5 group">
+              Intip Menu Hemat <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+
+          <!-- Card 5 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center mb-5" aria-hidden="true">
+                <i class="fas fa-users-rectangle text-xl"></i>
+              </div>
+              <h3 class="font-bold text-slate-900 text-lg">Shared Cost (Patungan Kos)</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Kalkulator iuran bersama token listrik, internet WiFi, maupun air galon untuk membagi tagihan secara
+                transparan dan adil antar kawan kos.
+              </p>
+            </div>
+            <button
+              class="auth-trigger text-brand-dusty text-sm font-bold text-left mt-6 hover:text-dusty-700 inline-flex items-center gap-1.5 group">
+              Kelola Patungan <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+
+          <!-- Card 6 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center mb-5" aria-hidden="true">
+                <i class="fas fa-calendar-check text-xl"></i>
+              </div>
+              <h3 class="font-bold text-slate-900 text-lg">Habit & Streak Tracker</h3>
+              <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                Pelacak kebiasaan hidup sehat harian (minum air, olahraga kasur, dll) yang memotivasi Anda lewat
+                visualisasi skor keberhasilan beruntun.
+              </p>
+            </div>
+            <button
+              class="auth-trigger text-brand-dusty text-sm font-bold text-left mt-6 hover:text-dusty-700 inline-flex items-center gap-1.5 group">
+              Bangun Kebiasaan <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Paket Layanan Section -->
+    <section id="layanan" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-3xl mx-auto">
+          <span
+            class="text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-50 px-3 py-1.5 rounded-full">Pilihan
+            Paket</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
+            Investasi Murah untuk Hidup Mandiri Teratur
+          </h2>
+          <p class="text-slate-600 mt-4">
+            Pilih paket layanan yang paling sesuai dengan kebutuhan produktivitas dan skala anggaran hidup Anda.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12 sm:mt-16">
+
+          <!-- Pricing 1 -->
+          <div
+            class="bg-slate-50 border border-slate-200/60 rounded-3xl p-6 flex flex-col justify-between elevate-hover">
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg">Paket Gratisan</h4>
+              <p class="text-xs text-slate-600 mt-1">Dasar Manajemen Kos</p>
+
+              <div class="mt-6 flex items-baseline">
+                <span class="text-3xl font-black text-slate-900 font-mono">Rp 0</span>
+                <span class="text-xs text-slate-600 ml-1">/selamanya</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-xs text-slate-600">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Maks 30
+                  tugas aktif</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Maks 30
+                  transaksi keuangan</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Rekomendasi
+                  anti-stres dasar</li>
+                <li class="flex items-center gap-2 text-slate-300"><i class="fas fa-times text-xs"></i> Pengingat
+                  WhatsApp</li>
+              </ul>
+            </div>
+            <button
+              class="auth-trigger w-full mt-8 py-3 bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold rounded-xl text-xs transition-colors">
+              Mulai Gratis Sekarang
+            </button>
+          </div>
+
+          <!-- Pricing 2 (Highlighted Student) -->
+          <div
+            class="bg-gradient-to-b from-white to-dusty-50/20 border-2 border-brand-dusty rounded-3xl p-6 flex flex-col justify-between elevate-hover relative shadow-md">
+            <span
+              class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-brand-dusty text-white text-[9px] font-extrabold uppercase px-3 py-1 rounded-full tracking-wider">Terpopuler</span>
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg">Anak Kost Hemat</h4>
+              <p class="text-xs text-brand-dusty font-semibold mt-1">Premium Student</p>
+
+              <div class="mt-6 flex items-baseline">
+                <span class="text-3xl font-black text-slate-900 font-mono">Rp 15k</span>
+                <span class="text-xs text-slate-600 ml-1">/bulan</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-xs text-slate-600">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Unlimited
+                  To-Do List</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Unlimited
+                  catatan kas</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Ekspor PDF
+                  laporan bulanan</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Pengingat
+                  WhatsApp harian</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Resep menu
+                  hemat kustom</li>
+              </ul>
+            </div>
+            <button data-package="student"
+              class="btn-price-select w-full mt-8 py-3 bg-brand-dusty hover:bg-dusty-700 text-white font-bold rounded-xl text-xs shadow-md shadow-dusty-600/10 transition-all">
+              Upgrade Rp 15rb/Bulan
+            </button>
+          </div>
+
+          <!-- Pricing 3 -->
+          <div
+            class="bg-slate-50 border border-slate-200/60 rounded-3xl p-6 flex flex-col justify-between elevate-hover">
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg">Pekerja Rantau Pro</h4>
+              <p class="text-xs text-slate-600 mt-1">Professional Tier</p>
+
+              <div class="mt-6 flex items-baseline">
+                <span class="text-3xl font-black text-slate-900 font-mono">Rp 29k</span>
+                <span class="text-xs text-slate-600 ml-1">/bulan</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-xs text-slate-600">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Semua fitur
+                  Paket Student</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Eisenhower
+                  Matrix Priority</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Pelacakan
+                  multi-rekening</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Kolaborasi
+                  tugas & proyek</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Analitik
+                  Burnout Pro</li>
+              </ul>
+            </div>
+            <button data-package="pro"
+              class="btn-price-select w-full mt-8 py-3 bg-slate-800 hover:bg-slate-900 text-white font-bold rounded-xl text-xs transition-colors">
+              Berlangganan Rp 29rb/Bulan
+            </button>
+          </div>
+
+          <!-- Pricing 4 -->
+          <div
+            class="bg-slate-50 border border-slate-200/60 rounded-3xl p-6 flex flex-col justify-between elevate-hover">
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg">Kost Komunal</h4>
+              <p class="text-xs text-slate-600 mt-1">Shared Collective</p>
+
+              <div class="mt-6 flex items-baseline">
+                <span class="text-3xl font-black text-slate-900 font-mono">Rp 65k</span>
+                <span class="text-xs text-slate-600 ml-1">/bulan</span>
+              </div>
+
+              <ul class="mt-6 space-y-3 text-xs text-slate-600">
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Akses
+                  bersama s.d 5 akun</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Dasbor
+                  patungan terpusat</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Papan
+                  pengumuman kos</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i>
+                  Inventarisasi barang bersama</li>
+                <li class="flex items-center gap-2"><i class="fas fa-check text-brand-dusty text-xs"></i> Tagihan
+                  WhatsApp otomatis</li>
+              </ul>
+            </div>
+            <button data-package="komunal"
+              class="btn-price-select w-full mt-8 py-3 bg-slate-800 hover:bg-slate-900 text-white font-bold rounded-xl text-xs transition-colors">
+              Ambil Paket Rp 65rb/Bulan
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Testimonial Section -->
+    <section id="testimoni" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center max-w-3xl mx-auto">
+          <span
+            class="text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-50 px-3 py-1.5 rounded-full">Social
+            Proof</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
+            Cerita Sukses Transformasi Anak Rantau
+          </h2>
+          <p class="text-slate-600 mt-4">
+            Lihat bagaimana SahabatKos membantu anak rantau di berbagai kota mengatur keuangan, waktu, dan emosi mereka.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8 mt-12 sm:mt-16">
+
+          <!-- Testimoni 1 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <p class="text-sm text-slate-600 italic leading-relaxed">
+              "Dulu sebelum pakai SahabatKos, uang saku sebulan sering habis di minggu kedua. Sekarang berkat fitur Kost
+              Financial Ledger, saya bisa tahu pengeluaran tidak penting saya dan sukses bertahan hidup sampai akhir
+              bulan dengan tabungan tersisa!"
+            </p>
+            <div class="flex items-center gap-3 mt-6">
+              <div
+                class="w-10 h-10 rounded-full bg-dusty-100 flex items-center justify-center text-brand-dusty font-bold text-sm">
+                DP
+              </div>
+              <div>
+                <h5 class="text-sm font-bold text-slate-900">Dimas Prasetyo</h5>
+                <span class="text-[10px] text-slate-700 block">Mahasiswa Rantau UI Depok (Asal Surabaya)</span>
+                <span class="text-amber-500 text-xs mt-1 block">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimoni 2 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <p class="text-sm text-slate-600 italic leading-relaxed">
+              "Fitur Anti-Stres Routine Generator-nya penyelamat banget! Pas lagi burnout pulang lembur di kantor dan
+              sendirian di kosan, aplikasi ini nyaranin aktivitas meditasi ringan dan dengerin playlist lo-fi yang bikin
+              rileks. Highly recommended!"
+            </p>
+            <div class="flex items-center gap-3 mt-6">
+              <div
+                class="w-10 h-10 rounded-full bg-dusty-100 flex items-center justify-center text-brand-dusty font-bold text-sm">
+                SA
+              </div>
+              <div>
+                <h5 class="text-sm font-bold text-slate-900">Sarah Amelia</h5>
+                <span class="text-[10px] text-slate-700 block">Junior Frontend Developer (Asal Bandung)</span>
+                <span class="text-amber-500 text-xs mt-1 block">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimoni 3 -->
+          <div
+            class="bg-white border border-slate-100 rounded-2xl p-6 shadow-sm elevate-hover flex flex-col justify-between">
+            <p class="text-sm text-slate-600 italic leading-relaxed">
+              "Paket Kost Komunal bikin urusan bayar wifi, beli galon, dan token listrik kelompok nggak pake berantem
+              lagi. Semua tercatat transparan, tagihan otomatis dibagi rata ke WhatsApp masing-masing."
+            </p>
+            <div class="flex items-center gap-3 mt-6">
+              <div
+                class="w-10 h-10 rounded-full bg-dusty-100 flex items-center justify-center text-brand-dusty font-bold text-sm">
+                FK
+              </div>
+              <div>
+                <h5 class="text-sm font-bold text-slate-900">Fikri & Rekan</h5>
+                <span class="text-[10px] text-slate-700 block">Kontrakan Bersama (Yogyakarta)</span>
+                <span class="text-amber-500 text-xs mt-1 block">⭐⭐⭐⭐⭐</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. FAQ Section (Accordion) -->
+    <section id="faq" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+
+        <div class="text-center">
+          <span
+            class="text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-50 px-3 py-1.5 rounded-full">Tanya
+            Jawab</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
+            Pertanyaan yang Sering Diajukan
+          </h2>
+          <p class="text-slate-600 mt-4">
+            Kami menjawab beberapa kekhawatiran terbesar Anda tentang pemanfaatan platform SahabatKos.
+          </p>
+        </div>
+
+        <div class="mt-12 space-y-4">
+
+          <!-- Accordion Item 1 -->
+          <div class="border border-slate-200/70 rounded-2xl overflow-hidden">
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-bold text-slate-800 hover:bg-slate-50 flex justify-between items-center transition-colors" aria-expanded="false" aria-controls="faq-answer-1">
+              <span id="faq-q-1">Apakah SahabatKos benar-benar gratis untuk digunakan?</span>
+              <i class="fas fa-chevron-down accordion-icon text-xs text-slate-600 transition-transform" aria-hidden="true"></i>
+            </button>
+            <div id="faq-answer-1" class="accordion-content bg-slate-50/50" role="region" aria-labelledby="faq-q-1">
+              <p class="px-6 py-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                Ya, fitur inti seperti pembuatan <em>to-do list</em> dan pencatatan keuangan dasar tersedia gratis
+                selamanya untuk membantu seluruh anak rantau Indonesia. Kami menyediakan paket premium hanya bagi yang
+                membutuhkan fitur kustomisasi lanjutan dan integrasi WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <!-- Accordion Item 2 -->
+          <div class="border border-slate-200/70 rounded-2xl overflow-hidden">
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-bold text-slate-800 hover:bg-slate-50 flex justify-between items-center transition-colors" aria-expanded="false" aria-controls="faq-answer-2">
+              <span id="faq-q-2">Bagaimana cara kerja pengingat WhatsApp di SahabatKos?</span>
+              <i class="fas fa-chevron-down accordion-icon text-xs text-slate-600 transition-transform" aria-hidden="true"></i>
+            </button>
+            <div id="faq-answer-2" class="accordion-content bg-slate-50/50" role="region" aria-labelledby="faq-q-2">
+              <p class="px-6 py-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                Jika Anda mengaktifkan paket premium, sistem kami akan mengirimkan rangkuman tugas esensial dan sisa
+                budget harian Anda langsung ke nomor WhatsApp terdaftar setiap pagi pukul 07.00 WIB.
+              </p>
+            </div>
+          </div>
+
+          <!-- Accordion Item 3 -->
+          <div class="border border-slate-200/70 rounded-2xl overflow-hidden">
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-bold text-slate-800 hover:bg-slate-50 flex justify-between items-center transition-colors" aria-expanded="false" aria-controls="faq-answer-3">
+              <span id="faq-q-3">Apakah data keuangan saya aman dan rahasia?</span>
+              <i class="fas fa-chevron-down accordion-icon text-xs text-slate-600 transition-transform" aria-hidden="true"></i>
+            </button>
+            <div id="faq-answer-3" class="accordion-content bg-slate-50/50" role="region" aria-labelledby="faq-q-3">
+              <p class="px-6 py-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                Keamanan data adalah prioritas utama kami. Seluruh catatan finansial dan personal dienkripsi di server
+                database aman, tidak akan pernah dibagikan ke pihak ketiga mana pun.
+              </p>
+            </div>
+          </div>
+
+          <!-- Accordion Item 4 -->
+          <div class="border border-slate-200/70 rounded-2xl overflow-hidden">
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-bold text-slate-800 hover:bg-slate-50 flex justify-between items-center transition-colors" aria-expanded="false" aria-controls="faq-answer-4">
+              <span id="faq-q-4">Apakah saya bisa menggunakan aplikasi ini di laptop dan HP sekaligus?</span>
+              <i class="fas fa-chevron-down accordion-icon text-xs text-slate-600 transition-transform" aria-hidden="true"></i>
+            </button>
+            <div id="faq-answer-4" class="accordion-content bg-slate-50/50" role="region" aria-labelledby="faq-q-4">
+              <p class="px-6 py-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                Bisa! SahabatKos dikembangkan dengan arsitektur web responsif moderen. Anda cukup login dengan akun yang
+                sama, dan seluruh data tugas serta keuangan Anda akan tersinkronisasi instan secara real-time.
+              </p>
+            </div>
+          </div>
+
+          <!-- Accordion Item 5 -->
+          <div class="border border-slate-200/70 rounded-2xl overflow-hidden">
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-bold text-slate-800 hover:bg-slate-50 flex justify-between items-center transition-colors" aria-expanded="false" aria-controls="faq-answer-5">
+              <span id="faq-q-5">Bagaimana cara melakukan pembayaran jika ingin upgrade ke paket Pro?</span>
+              <i class="fas fa-chevron-down accordion-icon text-xs text-slate-600 transition-transform" aria-hidden="true"></i>
+            </button>
+            <div id="faq-answer-5" class="accordion-content bg-slate-50/50" role="region" aria-labelledby="faq-q-5">
+              <p class="px-6 py-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                Kami menyediakan metode pembayaran instan dan mudah melalui transfer bank otomatis (VA) serta seluruh
+                jenis e-wallet utama Indonesia seperti GoPay, OVO, Dana, dan LinkAja.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Call To Action (CTA) Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div style="background: linear-gradient(135deg, #754B4D 0%, #A86A65 100%);"
+        class="rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-xl">
+        <div
+          class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(255,255,255,0.08),transparent_50%)]">
+        </div>
+        <div class="relative z-10 max-w-3xl">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+            Mulai Ubah Hidup Rantaumu yang Berantakan Menjadi Lebih Teratur Hari Ini
+          </h2>
+          <p class="mt-4 text-dusty-100 text-sm sm:text-base leading-relaxed">
+            Bergabunglah dengan puluhan ribu anak kos cerdas lainnya. Gratis, tanpa perlu kartu kredit, setup instan
+            dalam hitungan detik.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <button
+              class="auth-trigger px-6 py-3.5 bg-white font-bold rounded-xl text-sm shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all"
+              style="color: #754B4D;">
+              Daftar Akun Gratis Sekarang
+            </button>
+            <a href="#hubungi-kami"
+              class="inline-flex justify-center items-center px-6 py-3.5 border border-white/30 hover:border-white text-white font-bold rounded-xl text-sm transition-colors">
+              Hubungi Tim Sales / Komunitas
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. Contact Section -->
+    <section id="hubungi-kami" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12">
+
+          <!-- Contact Info -->
+          <div>
+            <span
+              class="text-xs font-bold text-brand-dusty uppercase tracking-widest bg-dusty-50 px-3 py-1.5 rounded-full">Hubungi
+              Kami</span>
+            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-4">
+              Ada Kendala atau Ingin Bertanya?
+            </h2>
+            <p class="text-slate-600 mt-6 leading-relaxed">
+              Tim support dan administrator kami siap membantu kelancaran hidup mandiri Anda. Hubungi kami melalui kanal
+              resmi di bawah, atau isi formulir pemesanan paket kustom.
+            </p>
+
+            <div class="mt-8 space-y-6 text-sm text-slate-700">
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-brand-dusty shadow-sm shrink-0" aria-hidden="true">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-950">Email Resmi</h3>
+                  <p class="text-slate-600 text-xs"><a href="mailto:support@sahabatkos.com">support@sahabatkos.com</a></p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-brand-dusty shadow-sm shrink-0" aria-hidden="true">
+                  <i class="fab fa-whatsapp text-lg"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-950">WhatsApp Admin</h3>
+                  <p class="text-slate-600 text-xs"><a href="https://wa.me/6281234567890">+62 812-3456-7890</a></p>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-brand-dusty shadow-sm shrink-0" aria-hidden="true">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-950">Lokasi Kantor</h3>
+                  <p class="text-slate-600 text-xs">Jakarta, Indonesia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Form -->
+          <div class="bg-white border border-slate-200/60 p-6 sm:p-8 rounded-2xl shadow-sm">
+            <h4 class="font-bold text-slate-900 text-lg mb-6">Formulir Pesan & Pemesanan</h4>
+            <form id="contact-form" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contact-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Nama
+                    Lengkap</label>
+                  <input type="text" id="contact-name" required
+                    class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                    placeholder="Andi Pratama" aria-label="Nama lengkap">
+                </div>
+                <div>
+                  <label for="contact-wa" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">No. WhatsApp
+                    Aktif</label>
+                  <input type="tel" id="contact-wa" required
+                    class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                    placeholder="0812xxxxxxxx" aria-label="Nomor WhatsApp aktif">
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-email" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Alamat Email</label>
+                <input type="email" id="contact-email" required
+                  class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                  placeholder="andi@email.com" aria-label="Alamat email">
+              </div>
+
+              <div>
+                <label for="contact-category" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Kategori
+                  Keperluan</label>
+                <select id="contact-category"
+                  class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all" aria-label="Kategori keperluan">
+                  <option value="Tanya">Tanya Seputar Layanan</option>
+                  <option value="Upgrade">Upgrade Akun Premium</option>
+                  <option value="Komunal">Pemesanan Paket Komunal (Grup)</option>
+                  <option value="Bug">Laporan Kendala Teknis / Bug</option>
+                </select>
+              </div>
+
+              <div id="komunal-fields" class="hidden space-y-4 border-t border-slate-100 pt-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="activation-date" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Rencana Tanggal
+                      Aktivasi</label>
+                    <input type="date" id="activation-date"
+                      class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all" aria-label="Rencana tanggal aktivasi">
+                  </div>
+                  <div>
+                    <label for="member-count" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Jumlah Anggota
+                      Kos</label>
+                    <input type="number" id="member-count" min="2" max="20"
+                      class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                      placeholder="5" aria-label="Jumlah anggota kos">
+                  </div>
+                </div>
+                <div>
+                  <label for="kos-address" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Alamat Lengkap
+                    Kos/Kontrakan</label>
+                  <textarea id="kos-address" rows="2"
+                    class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all placeholder:text-slate-300"
+                    placeholder="Jl. Anggrek No. 12, Depok..." aria-label="Alamat lengkap kos atau kontrakan"></textarea>
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Detail Pesan
+                  Anda</label>
+                <textarea id="contact-message" required rows="3"
+                  class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all placeholder:text-slate-300"
+                  placeholder="Tuliskan detail pertanyaan atau pesanan Anda..." aria-label="Detail pesan atau pertanyaan"></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full py-3.5 bg-brand-dusty hover:bg-dusty-700 text-white font-bold rounded-xl text-xs shadow-md transition-colors">
+                Kirim Pesan via Integrasi WhatsApp
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 16. Footer Section -->
+    <footer class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800" role="contentinfo" aria-label="Footer">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+
+          <!-- Column 1 -->
+          <div class="col-span-2 sm:col-span-1">
+            <h3 class="text-white font-extrabold text-lg tracking-tight flex items-center gap-2 mb-4">
+              <i class="fas fa-home text-brand-dusty" aria-hidden="true"></i> SahabatKos
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-6">
+              Digital survival kit terbaik yang menemani dan menstrukturisasi hari-hari independen anak rantau di
+              Indonesia.
+            </p>
+            <div class="flex gap-4" aria-label="Ikuti kami di media sosial">
+              <a href="https://instagram.com/sahabatkos" aria-label="Ikuti SahabatKos di Instagram"
+                class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-dusty flex items-center justify-center text-slate-300 hover:text-white transition-colors">
+                <i class="fab fa-instagram text-xs" aria-hidden="true"></i>
+              </a>
+              <a href="https://twitter.com/sahabatkos" aria-label="Ikuti SahabatKos di Twitter"
+                class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-dusty flex items-center justify-center text-slate-300 hover:text-white transition-colors">
+                <i class="fab fa-twitter text-xs" aria-hidden="true"></i>
+              </a>
+              <a href="https://linkedin.com/company/sahabatkos" aria-label="Ikuti SahabatKos di LinkedIn"
+                class="w-8 h-8 rounded-full bg-slate-800 hover:bg-brand-dusty flex items-center justify-center text-slate-300 hover:text-white transition-colors">
+                <i class="fab fa-linkedin-in text-xs" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2 -->
+          <nav aria-labelledby="footer-nav-1">
+            <h4 id="footer-nav-1" class="text-white font-bold text-xs uppercase tracking-wider mb-4">Quick Links</h4>
+            <ul class="space-y-2 text-xs">
+              <li><a href="#" class="hover:text-white transition-colors">Beranda</a></li>
+              <li><a href="#about" class="hover:text-white transition-colors">Tentang Kami</a></li>
+              <li><a href="#fitur" class="hover:text-white transition-colors">Fitur Unggulan</a></li>
+              <li><a href="#layanan" class="hover:text-white transition-colors">Paket Harga</a></li>
+              <li><a href="#testimoni" class="hover:text-white transition-colors">Testimoni</a></li>
+            </ul>
+          </nav>
+
+          <!-- Column 3 -->
+          <nav aria-labelledby="footer-nav-2">
+            <h4 id="footer-nav-2" class="text-white font-bold text-xs uppercase tracking-wider mb-4">Layanan Fitur</h4>
+            <ul class="space-y-2 text-xs">
+              <li><a href="#" class="auth-trigger hover:text-white transition-colors">To-Do List Pintar</a></li>
+              <li><a href="#" class="auth-trigger hover:text-white transition-colors">Catatan Finansial</a></li>
+              <li><a href="#" class="auth-trigger hover:text-white transition-colors">Generator Anti-Stres</a></li>
+              <li><a href="#" class="auth-trigger hover:text-white transition-colors">Shared Cost (Patungan)</a></li>
+              <li><a href="#" class="auth-trigger hover:text-white transition-colors">Streak Tracker</a></li>
+            </ul>
+          </nav>
+
+          <!-- Column 4 -->
+          <div aria-labelledby="footer-contact">
+            <h4 id="footer-contact" class="text-white font-bold text-xs uppercase tracking-wider mb-4">Hubungi Admin</h4>
+            <ul class="space-y-2 text-xs text-slate-600">
+              <li><i class="fas fa-envelope mr-1.5 text-brand-dusty" aria-hidden="true"></i><a href="mailto:support@sahabatkos.com" class="hover:text-white transition-colors">support@sahabatkos.com</a></li>
+              <li><i class="fab fa-whatsapp mr-1.5 text-brand-dusty" aria-hidden="true"></i><a href="https://wa.me/6281234567890" class="hover:text-white transition-colors">+62 812-3456-7890</a></li>
+              <li><i class="fas fa-map-marker-alt mr-1.5 text-brand-dusty" aria-hidden="true"></i> Jakarta, Indonesia</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div
+          class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row justify-between items-center text-slate-600 text-xs">
+          <p>© 2026 SahabatKos. All rights reserved.</p>
+          <div class="flex gap-4 mt-4 sm:mt-0">
+            <a href="#" class="hover:text-white transition-colors">Kebijakan Privasi</a>
+            <span aria-hidden="true">|</span>
+            <a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+  <!-- =========================================================
+       MOCKUP AUTH MODAL
+       ========================================================= -->
+  <div id="login-modal"
+    class="hidden fixed inset-0 z-[100] bg-slate-900/60 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+    <div
+      class="bg-white border border-slate-200 rounded-2xl w-full max-w-sm shadow-2xl relative overflow-hidden animate-fade-in-up">
+      <button class="close-modal-btn absolute top-4 right-4 text-slate-600 hover:text-slate-700 p-1" aria-label="Tutup modal">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+
+      <!-- LOGIN TAB -->
+      <div id="login-form-wrapper" class="p-6 sm:p-8">
+        <h3 id="modal-title" class="font-extrabold text-slate-900 text-xl tracking-tight flex items-center gap-1.5">
+          <i class="fas fa-home text-brand-dusty" aria-hidden="true"></i> Masuk SahabatKos
+        </h3>
+<p class="text-xs text-slate-600 mt-1">Kelola kembali kehidupan perantauanmu.</p>
+
+        <form id="login-form" class="mt-6 space-y-4">
+          <div>
+            <label for="login-email" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Alamat Email</label>
+            <input type="email" id="login-email" required
+              class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+              placeholder="andi@email.com" aria-label="Alamat email untuk masuk">
+          </div>
+          <div>
+            <label for="login-pass" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Kata Sandi</label>
+            <input type="password" id="login-pass" required
+              class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+              placeholder="••••••••" aria-label="Kata sandi untuk masuk">
+          </div>
+          <button type="submit"
+            class="w-full py-3.5 bg-brand-dusty hover:bg-dusty-700 text-white font-bold rounded-xl text-xs shadow-md transition-colors mt-2" aria-label="Masuk sekarang">
+            Masuk Sekarang
+          </button>
+        </form>
+
+        <div class="mt-6 text-center text-xs">
+          <span class="text-slate-600">Belum punya akun?</span>
+          <button id="switch-to-register" class="text-brand-dusty font-bold hover:underline ml-1" aria-label="Pindah ke formulir pendaftaran">Daftar
+            Gratis</button>
+        </div>
+      </div>
+
+      <!-- REGISTER TAB -->
+      <div id="register-form-wrapper" class="hidden p-6 sm:p-8">
+        <h3 class="font-extrabold text-slate-900 text-xl tracking-tight flex items-center gap-1.5">
+          <i class="fas fa-user-plus text-brand-dusty" aria-hidden="true"></i> Daftar SahabatKos
+        </h3>
+<p class="text-xs text-slate-600 mt-1">Langkah pertama kehidupan yang lebih teratur.</p>
+
+        <form id="register-form" class="mt-6 space-y-4">
+          <div>
+            <label for="reg-name" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Nama
+              Panggilan</label>
+            <input type="text" id="reg-name" required
+              class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+              placeholder="Andi" aria-label="Nama panggilan">
+          </div>
+          <div>
+            <label for="reg-email" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Alamat Email</label>
+            <input type="email" id="reg-email" required
+              class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+              placeholder="andi@email.com" aria-label="Alamat email untuk pendaftaran">
+          </div>
+          <div>
+            <label for="reg-pass" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Kata Sandi</label>
+            <input type="password" id="reg-pass" required
+              class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+              placeholder="Buat sandi minimal 6 karakter" aria-label="Buat kata sandi minimal 6 karakter">
+          </div>
+          <button type="submit"
+            class="w-full py-3.5 bg-brand-dusty hover:bg-dusty-700 text-white font-bold rounded-xl text-xs shadow-md transition-colors mt-2" aria-label="Buat akun gratis">
+            Buat Akun Gratis
+          </button>
+        </form>
+
+        <div class="mt-6 text-center text-xs">
+          <span class="text-slate-600">Sudah punya akun?</span>
+          <button id="switch-to-login" class="text-brand-dusty font-bold hover:underline ml-1" aria-label="Pindah ke formulir masuk">Masuk</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- =========================================================
+       DASHBOARD ACTIVE WORKSPACE VIEW
+       ========================================================= -->
+  <div id="dashboard-app" class="hidden min-h-screen bg-slate-50 flex flex-col md:flex-row pb-16 md:pb-0">
+
+    <!-- Dashboard Mobile Header -->
+    <div
+      class="md:hidden bg-white border-b border-slate-200 px-6 py-4 flex items-center justify-between sticky top-0 z-30">
+      <a href="#" class="text-base font-extrabold text-brand-dusty flex items-center gap-1.5">
+        <i class="fas fa-home"></i> SahabatKos
+      </a>
+      <div class="flex items-center gap-3">
+        <span id="db-mobile-user-package"
+          class="bg-dusty-50 text-dusty-700 text-[8px] font-bold px-2.5 py-0.5 rounded-full">Free Tier</span>
+        <button onclick="logout()" class="text-red-500 text-sm p-1"><i class="fas fa-sign-out-alt"></i> Keluar </button>
+      </div>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="hidden md:flex w-full md:w-64 bg-white border-r border-slate-200 flex-col justify-between shrink-0" aria-label="Menu navigasi sidebar">
+
+      <!-- Upper Section -->
+      <div class="p-6">
+
+        <!-- Logo -->
+        <a href="#" class="text-lg font-black text-brand-dusty flex items-center gap-1.5" aria-label="SahabatKos - Beranda">
+          <i class="fas fa-home" aria-hidden="true"></i> SahabatKos
+        </a>
+
+        <!-- Logged In User Profile -->
+        <div class="mt-6 p-4 bg-slate-50 border border-slate-100 rounded-xl flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-full bg-dusty-100 text-dusty-800 flex items-center justify-center font-bold text-sm select-none" aria-hidden="true">
+            <i class="fas fa-user-astronaut"></i>
+          </div>
+          <div class="overflow-hidden">
+            <h5 id="db-user-name" class="font-bold text-slate-800 text-xs truncate">Andi Pratama</h5>
+            <span id="db-user-email" class="text-[9px] text-slate-600 block truncate">andi@email.com</span>
+            <span id="db-user-package"
+              class="inline-block bg-dusty-50 text-dusty-700 text-[8px] font-bold px-1.5 py-0.5 rounded-full mt-1">Free
+              Tier</span>
+          </div>
+        </div>
+
+        <!-- Sidebar Navigation Options -->
+        <nav class="mt-8 space-y-1.5 flex flex-col text-xs font-bold text-slate-600" aria-label="Menu tab aplikasi">
+          <button data-tab="overview"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl bg-dusty-600 text-white flex items-center gap-2.5 transition-all" aria-label="Tab ringkasan dasbor" aria-selected="true">
+            <i class="fas fa-th-large text-sm shrink-0" aria-hidden="true"></i> Ringkasan Dasbor
+          </button>
+          <button data-tab="todo"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl hover:bg-slate-100 flex items-center gap-2.5 transition-all" aria-label="Tab Smart To-Do List" aria-selected="false">
+            <i class="fas fa-list-check text-sm shrink-0" aria-hidden="true"></i> Smart To-Do List
+          </button>
+          <button data-tab="finance"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl hover:bg-slate-100 flex items-center gap-2.5 transition-all" aria-label="Tab Kost Financial Kas" aria-selected="false">
+            <i class="fas fa-wallet text-sm shrink-0" aria-hidden="true"></i> Kost Financial Kas
+          </button>
+          <button data-tab="routine"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl hover:bg-slate-100 flex items-center gap-2.5 transition-all" aria-label="Tab Mood Stres Relief" aria-selected="false">
+            <i class="fas fa-heart-pulse text-sm shrink-0" aria-hidden="true"></i> Mood Stres Relief
+          </button>
+          <button data-tab="kuliner"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl hover:bg-slate-100 flex items-center gap-2.5 transition-all" aria-label="Tab Kuliner Hemat" aria-selected="false">
+            <i class="fas fa-utensils text-sm shrink-0" aria-hidden="true"></i> Kuliner Hemat
+          </button>
+          <button data-tab="patungan"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl hover:bg-slate-100 flex items-center gap-2.5 transition-all" aria-label="Tab Patungan Shared Cost" aria-selected="false">
+            <i class="fa-solid fa-users-rectangle" aria-hidden="true"></i>Patungan (Shared)
+          </button>
+          <button data-tab="habits"
+            class="db-tab-trigger w-full px-4 py-3 text-left rounded-xl hover:bg-slate-100 flex items-center gap-2.5 transition-all" aria-label="Tab Streak Habits" aria-selected="false">
+            <i class="fas fa-calendar-check text-sm shrink-0" aria-hidden="true"></i> Streak Habits
+          </button>
+        </nav>
+      </div>
+
+      <!-- Lower Section -->
+      <div class="p-6 border-t border-slate-100">
+        <button onclick="logout()"
+          class="w-full px-4 py-3 text-left text-xs font-bold text-red-500 hover:bg-red-50 rounded-xl flex items-center gap-2.5 transition-colors" aria-label="Keluar dari aplikasi">
+          <i class="fas fa-sign-out-alt text-sm" aria-hidden="true"></i> Keluar Aplikasi
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="flex-1 p-6 md:p-10 overflow-y-auto max-h-screen" role="main" aria-label="Konten utama aplikasi">
+
+      <!-- ==================== OVERVIEW TAB ==================== -->
+      <div id="tab-overview" class="tab-content active space-y-6">
+        <div class="flex justify-between items-center border-b border-slate-200/60 pb-4">
+          <div>
+            <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Ringkasan Dasbor</h2>
+            <p class="text-[11px] text-slate-600 mt-1">Status kelola harian Anda di perantauan.</p>
+          </div>
+          <span class="text-xs text-slate-600 font-semibold"><i class="far fa-clock mr-1"></i> Data
+            Tersinkronisasi</span>
+        </div>
+
+        <!-- Metric Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="bg-white border border-slate-100 p-5 rounded-2xl shadow-sm flex items-center justify-between">
+            <div>
+              <span class="text-[10px] text-slate-600 font-bold uppercase tracking-wider">Tugas Aktif</span>
+              <h3 id="overview-tasks-count" class="text-xl font-black text-slate-900 mt-1" aria-live="polite">0 Aktif</h3>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg">
+              <i class="fas fa-tasks"></i>
+            </div>
+          </div>
+          <div class="bg-white border border-slate-100 p-5 rounded-2xl shadow-sm flex items-center justify-between">
+            <div>
+              <span class="text-[10px] text-slate-600 font-bold uppercase tracking-wider">Sisa Saldo</span>
+              <h3 id="overview-balance" class="text-xl font-black text-dusty-600 mt-1" aria-live="polite">Rp 0</h3>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-dusty-50 text-dusty-600 flex items-center justify-center text-lg">
+              <i class="fas fa-wallet"></i>
+            </div>
+          </div>
+          <div class="bg-white border border-slate-100 p-5 rounded-2xl shadow-sm flex items-center justify-between">
+            <div>
+              <span class="text-[10px] text-slate-600 font-bold uppercase tracking-wider">Rata Streak Kebiasaan</span>
+              <h3 id="overview-habits-streak" class="text-xl font-black text-amber-600 mt-1" aria-live="polite">0 Hari</h3>
+            </div>
+            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center text-lg">
+              <i class="fas fa-fire"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-6">
+          <!-- Recent Activity -->
+          <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm">
+            <h4 class="font-bold text-slate-800 text-sm mb-4">Aktivitas Terkini</h4>
+            <div id="overview-recent-list" class="space-y-3">
+              <!-- Render dynamically -->
+            </div>
+          </div>
+
+          <!-- Quick Tip Card -->
+          <div style="background: linear-gradient(135deg, #754B4D 0%, #A86A65 100%);"
+            class="p-6 rounded-2xl shadow-md text-white flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center mb-4 text-white/80">
+                <i class="fas fa-lightbulb"></i>
+              </div>
+              <h4 class="font-bold text-base leading-snug">Tip Hemat Hari Ini</h4>
+              <p class="text-xs text-white/80 mt-2 leading-relaxed">
+                Membeli air galon isi ulang bersama anak kosan lain jauh lebih murah daripada membeli botol air mineral
+                eceran. Hemat pengeluaran bulananmu hingga Rp 35.000!
+              </p>
+            </div>
+            <button onclick="document.querySelector('[data-tab=\'kuliner\']').click()"
+              class="w-full mt-6 py-2.5 bg-white text-dusty-700 text-xs font-bold rounded-xl flex items-center justify-center gap-1.5 shadow">
+              Lihat Menu Hemat Warteg <i class="fas fa-arrow-right text-[10px]"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== TO-DO LIST TAB ==================== -->
+      <div id="tab-todo" class="tab-content space-y-6">
+        <div class="border-b border-slate-200/60 pb-4">
+          <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Smart To-Do List</h2>
+          <p class="text-[11px] text-slate-600 mt-1">Tulis dan jadwalkan tugas harianmu dengan NLP pintar.</p>
+        </div>
+
+        <!-- Add Input Box -->
+        <div class="bg-white border border-slate-100 p-4 rounded-2xl shadow-sm">
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="flex-1 relative">
+              <label for="todo-input" class="sr-only">Tambah tugas baru</label>
+              <input type="text" id="todo-input"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all pr-12"
+                placeholder="Contoh: Kuis fisika besok jam 8 pagi..." aria-label="Masukkan deskripsi tugas baru">
+              <span
+                class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-300 text-xs font-bold select-none cursor-help" title="Ketik hari (besok, lusa, hari ini) atau waktu untuk menjadwalkan otomatis" aria-hidden="true">NLP</span>
+            </div>
+            <button onclick="addTodo()"
+              class="px-6 py-3 bg-brand-dusty hover:bg-dusty-700 text-white rounded-xl text-xs font-bold shadow transition-colors shrink-0" aria-label="Tambah tugas baru">
+              Tambah Tugas
+            </button>
+          </div>
+        </div>
+
+        <!-- List Tasks -->
+        <div class="space-y-3" id="todo-list-items">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <!-- ==================== FINANCIAL LEDGER TAB ==================== -->
+      <div id="tab-finance" class="tab-content space-y-6">
+        <div class="border-b border-slate-200/60 pb-4">
+          <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Kost Financial Ledger</h2>
+          <p class="text-[11px] text-slate-600 mt-1">Catat dan pantau setiap rupiah anggaran di perantauan.</p>
+        </div>
+
+        <!-- Budget Cap Alert Container -->
+        <div id="budget-cap-alert" class="hidden"></div>
+
+        <!-- Statistics Widget -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm text-center">
+            <span class="text-[10px] text-slate-600 font-bold uppercase tracking-wider">Total Sisa Dompet</span>
+            <h3 id="finance-balance" class="text-xl font-black text-slate-900 mt-1">Rp 0</h3>
+          </div>
+          <div class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm text-center">
+            <span class="text-[10px] text-slate-600 font-bold uppercase tracking-wider text-dusty-600">Total
+              Pemasukan</span>
+            <h3 id="finance-income" class="text-xl font-black text-dusty-600 mt-1">Rp 0</h3>
+          </div>
+          <div class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm text-center">
+            <span class="text-[10px] text-slate-600 font-bold uppercase tracking-wider text-red-600">Total
+              Pengeluaran</span>
+            <h3 id="finance-expense" class="text-xl font-black text-red-600 mt-1">Rp 0</h3>
+          </div>
+        </div>
+
+        <!-- Segmented Category Bar Chart (Gen Z Bento style) -->
+        <div id="finance-distribution-card"
+          class="hidden bg-white border border-slate-100 p-6 rounded-2xl shadow-sm space-y-4">
+          <div class="flex justify-between items-center">
+            <h4 class="font-bold text-slate-800 text-sm">Distribusi Pengeluaran</h4>
+            <span
+              class="text-[9px] bg-slate-100 text-slate-700 font-bold px-2 py-0.5 rounded uppercase tracking-wider">Bulan
+              Ini</span>
+          </div>
+
+          <!-- Segmented Multi-color Bar -->
+          <div id="finance-bar-chart"
+            class="w-full h-5 bg-slate-100 rounded-full flex overflow-hidden border border-slate-200/50">
+            <!-- Dynamically populated segments -->
+          </div>
+
+          <!-- Legend list -->
+          <div id="finance-bar-legend" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 pt-2">
+            <!-- Dynamically populated legend items -->
+          </div>
+        </div>
+
+        <!-- Inputs Card -->
+        <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm">
+          <h4 class="font-bold text-slate-800 text-sm mb-4">Catat Transaksi Baru</h4>
+
+          <div class="grid sm:grid-cols-3 gap-4">
+            <div>
+              <label for="finance-category" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Kategori</label>
+              <select id="finance-category"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all" aria-label="Pilih kategori transaksi">
+                <option value="Makan">Makan / Minum</option>
+                <option value="Kost">Bayar Kost / Kontrakan</option>
+                <option value="Print/Buku">Print / Tugas Kuliah</option>
+                <option value="Hangout">Main / Hangout</option>
+                <option value="Token Listrik">Token Listrik / Air</option>
+                <option value="Uang Saku">Uang Saku Orang Tua (Pemasukan)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="finance-amount" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Nominal
+                (Rupiah)</label>
+              <input type="number" id="finance-amount"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                placeholder="25000" aria-label="Masukkan nominal dalam rupiah">
+            </div>
+
+            <div>
+              <label for="finance-custom-category" class="block text-[10px] font-bold text-slate-700 uppercase tracking-wider mb-2">Kategori Kustom
+                (Opsional)</label>
+              <input type="text" id="finance-custom-category"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                placeholder="Contoh: Servis motor" aria-label="Masukkan kategori kustom jika ada">
+            </div>
+          </div>
+
+          <div class="flex gap-4 mt-6">
+            <button onclick="addTransaction('expense')"
+              class="flex-1 py-3 bg-red-600 hover:bg-red-700 text-white rounded-xl text-xs font-bold shadow transition-colors" aria-label="Catat pengeluaran">
+              <i class="fas fa-arrow-up mr-1" aria-hidden="true"></i> Catat Pengeluaran
+            </button>
+            <button onclick="addTransaction('income')"
+              class="flex-1 py-3 bg-brand-dusty hover:bg-dusty-700 text-white rounded-xl text-xs font-bold shadow transition-colors" aria-label="Catat pemasukan">
+              <i class="fas fa-arrow-down mr-1" aria-hidden="true"></i> Catat Pemasukan
+            </button>
+          </div>
+        </div>
+
+        <!-- Transaction History -->
+        <div class="space-y-3">
+          <h4 class="font-bold text-slate-800 text-sm">Riwayat Transaksi</h4>
+          <div id="finance-history" class="space-y-2">
+            <!-- Render dynamically -->
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== MOOD STRES RELIEF TAB ==================== -->
+      <div id="tab-routine" class="tab-content space-y-6">
+        <div class="border-b border-slate-200/60 pb-4">
+          <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Anti-Stres Routine Generator</h2>
+          <p class="text-[11px] text-slate-600 mt-1">Dapatkan saran aktivitas sehat penenang pikiran adaptif.</p>
+        </div>
+
+        <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm">
+          <label for="mood-selector" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-3">Bagaimana kondisi
+            pikiran/mood Anda saat ini?</label>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <select id="mood-selector"
+              class="flex-1 px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all" aria-label="Pilih kondisi pikiran atau mood Anda saat ini">
+              <option value="" disabled selected>Pilih salah satu mood Anda</option>
+              <option value="stres">Kepala Pusing / Jenuh Tugas (Stres)</option>
+              <option value="bosan">Mager di Kamar Kos / Suntuk (Bosan)</option>
+              <option value="homesick">Kangen Rumah / Kesepian (Homesick)</option>
+            </select>
+            <button onclick="generateMoodTip()"
+              class="px-6 py-3 bg-brand-dusty hover:bg-dusty-700 text-white rounded-xl text-xs font-bold shadow transition-colors shrink-0" aria-label="Cari rekomendasi aktivitas berdasarkan mood yang dipilih">
+              Cari Rekomendasi
+            </button>
+          </div>
+        </div>
+
+        <!-- Output Card -->
+        <div id="mood-result-card"
+          class="hidden bg-white border border-slate-100 rounded-2xl p-6 shadow-md transition-all">
+          <div class="flex items-start gap-4">
+            <div
+              class="w-12 h-12 rounded-xl bg-dusty-50 text-brand-dusty flex items-center justify-center shrink-0">
+              <i id="mood-tip-icon" class="fas fa-lungs text-2xl text-dusty-600"></i>
+            </div>
+            <div class="flex-1">
+              <h3 id="mood-tip-title" class="font-extrabold text-slate-900 text-base leading-snug">Judul Rekomendasi
+              </h3>
+              <p id="mood-tip-desc" class="text-xs text-slate-600 mt-2 leading-relaxed">Deskripsi singkat mengenai
+                aktivitas penenang diri.</p>
+
+              <!-- Visual Breathing Area (only shown during breathing exercises) -->
+              <div id="breathing-visualizer"
+                class="hidden my-8 flex flex-col items-center justify-center gap-4 text-center">
+                <div class="relative w-40 h-40 flex items-center justify-center">
+                  <!-- Central Breathing Circle -->
+                  <div id="breathing-circle"
+                    class="w-24 h-24 rounded-full bg-rosewater/20 border-2 border-brand-teal flex items-center justify-center text-slate-800 font-extrabold text-sm transition-all duration-[1000ms] shadow-inner">
+                    <span id="breathing-seconds" class="text-xl font-black">4</span>
+                  </div>
+                </div>
+                <div>
+                  <h4 id="breathing-instruction" class="font-black text-brand-dusty text-sm uppercase tracking-wider">
+                    Tarik Napas...</h4>
+                  <p id="breathing-subtext" class="text-[10px] text-slate-600 mt-1">Ikuti pola kembang kempis lingkaran
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-4 border-t border-slate-100 pt-4">
+                <h5 class="text-[10px] font-bold text-slate-600 uppercase tracking-wider mb-2">Instruksi Langkah:</h5>
+                <ul id="mood-tip-steps" class="space-y-2 text-xs">
+                  <!-- Steps populated dynamically -->
+                </ul>
+              </div>
+
+              <!-- Interactive Action Area -->
+              <div id="mood-action-container" class="mt-6 flex items-center gap-3">
+                <!-- Buttons injected dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== KULINER HEMAT TAB ==================== -->
+      <div id="tab-kuliner" class="tab-content space-y-6">
+        <div class="border-b border-slate-200/60 pb-4">
+          <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Kuliner Hemat Planner</h2>
+          <p class="text-[11px] text-slate-600 mt-1">Ide menu masakan murah bernutrisi penyeimbang dompet.</p>
+        </div>
+
+        <!-- Tier Switch Buttons -->
+        <div class="flex gap-3">
+          <button onclick="selectKulinerTier('under10')" data-tier="under10"
+            class="kuliner-tier-btn flex-1 py-2.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-bold transition-all">
+            Di Bawah Rp 10.000
+          </button>
+          <button onclick="selectKulinerTier('under15')" data-tier="under15"
+            class="kuliner-tier-btn flex-1 py-2.5 bg-brand-dusty text-white rounded-xl text-xs font-bold transition-all">
+            Di Bawah Rp 15.000
+          </button>
+          <button onclick="selectKulinerTier('under20')" data-tier="under20"
+            class="kuliner-tier-btn flex-1 py-2.5 bg-slate-100 text-slate-700 hover:bg-slate-200 rounded-xl text-xs font-bold transition-all">
+            Di Bawah Rp 20.000
+          </button>
+        </div>
+
+        <!-- Rendered Meal Cards -->
+        <div id="kuliner-items" class="grid sm:grid-cols-3 gap-6">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <!-- ==================== SHARED COST LEDGER TAB ==================== -->
+      <div id="tab-patungan" class="tab-content space-y-6">
+        <div class="border-b border-slate-200/60 pb-4">
+          <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Shared Cost Ledger (Patungan)</h2>
+          <p class="text-[11px] text-slate-600 mt-1">Bagi tagihan air galon, listrik, WiFi dengan transparan.</p>
+        </div>
+
+        <div class="bg-white border border-slate-100 p-6 rounded-2xl shadow-sm">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="patungan-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Nama Pengeluaran /
+                Tagihan</label>
+              <input type="text" id="patungan-name"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                placeholder="Contoh: Token Listrik Bersama" aria-label="Masukkan nama pengeluaran atau tagihan bersama">
+            </div>
+            <div>
+              <label for="patungan-total" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Total Pengeluaran
+                (Rupiah)</label>
+              <input type="number" id="patungan-total"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                placeholder="100000" aria-label="Masukkan total pengeluaran dalam rupiah">
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <label for="patungan-people" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Nama-Nama Anggota
+              (Pisahkan dengan koma)</label>
+            <textarea id="patungan-people" rows="2"
+              class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all placeholder:text-slate-300"
+              placeholder="Andi, Sarah, Fikri, Dimas" aria-label="Masukkan nama-nama anggota yang berpatungan, pisahkan dengan koma"></textarea>
+          </div>
+
+          <button onclick="calculatePatungan()"
+            class="w-full mt-6 py-3 bg-brand-dusty hover:bg-dusty-700 text-white font-bold rounded-xl text-xs shadow transition-colors" aria-label="Hitung dan tampilkan rincian pembagian patungan">
+            Hitung Rincian Pembagian
+          </button>
+        </div>
+
+        <!-- Output Result -->
+        <div id="patungan-output"
+          class="hidden bg-white border border-slate-100 rounded-2xl p-6 shadow-md space-y-4 transition-all">
+          <h4 class="font-extrabold text-slate-900 text-sm">Hasil Pembagian Patungan:</h4>
+
+          <ul id="patungan-summary-details" class="text-xs text-slate-600 space-y-1.5 border-b border-slate-100 pb-3">
+            <!-- Summary Details -->
+          </ul>
+
+          <div id="patungan-result-list" class="space-y-1.5">
+            <!-- Names list -->
+          </div>
+
+          <!-- Actions -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-3">
+            <button id="btn-patungan-share"
+              class="flex-1 py-2.5 bg-dusty-600 hover:bg-dusty-700 text-white rounded-xl text-xs font-bold shadow flex items-center justify-center gap-1.5 transition-colors" aria-label="Bagikan rincian pembagian patungan melalui WhatsApp">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i> Bagikan Rincian via WhatsApp
+            </button>
+            <button id="btn-patungan-copy"
+              class="flex-1 py-2.5 border border-slate-300 hover:border-slate-400 text-slate-700 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 transition-colors" aria-label="Salin rincian pembagian patungan ke clipboard">
+              <i class="far fa-copy" aria-hidden="true"></i> Salin Rincian Chat
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== STREAK HABITS TAB ==================== -->
+      <div id="tab-habits" class="tab-content space-y-6">
+        <div class="border-b border-slate-200/60 pb-4">
+          <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Habit & Streak Tracker</h2>
+          <p class="text-[11px] text-slate-600 mt-1">Bangun kedisiplinan kebiasaan hidup sehat di perantauan.</p>
+        </div>
+
+        <!-- Input Habit -->
+        <div class="bg-white border border-slate-100 p-4 rounded-2xl shadow-sm">
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="flex-1">
+              <label for="habit-input" class="sr-only">Tambah kebiasaan baru</label>
+              <input type="text" id="habit-input"
+                class="w-full px-4 py-3 border border-slate-200 focus:border-brand-dusty focus:ring-1 focus:ring-brand-dusty rounded-xl text-xs outline-none transition-all"
+                placeholder="Contoh: Push-up 10x..." aria-label="Masukkan nama kebiasaan baru yang ingin ditambahkan">
+            </div>
+            <button onclick="addHabit()"
+              class="px-6 py-3 bg-brand-dusty hover:bg-dusty-700 text-white rounded-xl text-xs font-bold shadow transition-colors shrink-0" aria-label="Tambah kebiasaan baru ke daftar">
+              Tambah Kebiasaan
+            </button>
+          </div>
+        </div>
+
+        <!-- List Habits -->
+        <div class="space-y-3" id="habit-list">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Dashboard Mobile Bottom Nav Bar -->
+    <div
+      class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 z-40 flex justify-around items-center px-2 py-1 shadow-[0_-4px_12px_rgba(0,0,0,0.03)]" role="navigation" aria-label="Menu navigasi mobile">
+      <button data-tab="overview"
+        class="db-tab-trigger flex flex-col items-center justify-center text-dusty-600 gap-1 flex-1 py-1.5" aria-label="Buka tab Ringkasan Dasbor">
+        <i class="fas fa-th-large text-base" aria-hidden="true"></i>
+        <span class="text-[9px] font-semibold">Home</span>
+      </button>
+      <button data-tab="todo"
+        class="db-tab-trigger flex flex-col items-center justify-center text-slate-700 hover:text-brand-dusty gap-1 flex-1 py-1.5" aria-label="Buka tab Smart To-Do List">
+        <i class="fas fa-list-check text-base" aria-hidden="true"></i>
+        <span class="text-[9px] font-semibold">Tugas</span>
+      </button>
+      <button data-tab="finance"
+        class="db-tab-trigger flex flex-col items-center justify-center text-slate-700 hover:text-brand-dusty gap-1 flex-1 py-1.5" aria-label="Buka tab Kost Financial Kas">
+        <i class="fas fa-wallet text-base" aria-hidden="true"></i>
+        <span class="text-[9px] font-semibold">Uang</span>
+      </button>
+      <button data-tab="routine"
+        class="db-tab-trigger flex flex-col items-center justify-center text-slate-700 hover:text-brand-dusty gap-1 flex-1 py-1.5" aria-label="Buka tab Mood Stres Relief">
+        <i class="fas fa-heart-pulse text-base" aria-hidden="true"></i>
+        <span class="text-[9px] font-semibold">Relief</span>
+      </button>
+      <button id="mobile-more-trigger"
+        class="flex flex-col items-center justify-center text-slate-700 hover:text-brand-dusty gap-1 flex-1 py-1.5" aria-label="Buka menu navigasi lengkap">
+        <i class="fas fa-ellipsis-h text-base" aria-hidden="true"></i>
+        <span class="text-[9px] font-semibold">Menu</span>
+      </button>
+    </div>
+
+    <!-- Mobile More Sheet Overlay -->
+    <div id="mobile-more-sheet"
+      class="hidden fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-xs flex items-end justify-center md:hidden">
+      <div id="mobile-sheet-content"
+        class="bg-white w-full rounded-t-3xl p-6 shadow-2xl space-y-4 max-h-[75vh] overflow-y-auto transition-transform duration-300">
+        <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+          <h4 class="font-extrabold text-slate-900 text-sm">Fitur Tambahan</h4>
+          <button id="close-more-sheet" class="text-slate-600 hover:text-slate-700 p-1 text-sm"><i
+              class="fas fa-times"></i></button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 py-2">
+          <button data-tab="kuliner"
+            class="db-tab-trigger-sheet flex flex-col items-start p-3 bg-slate-50 hover:bg-slate-100 border border-slate-100 rounded-xl gap-2 text-left w-full">
+            <span
+              class="w-8 h-8 rounded-lg bg-dusty-50 text-brand-dusty flex items-center justify-center text-sm"><i
+                class="fas fa-utensils"></i></span>
+            <span class="text-xs font-bold text-slate-800">Kuliner Hemat</span>
+          </button>
+          <button data-tab="patungan"
+            class="db-tab-trigger-sheet flex flex-col items-start p-3 bg-slate-50 hover:bg-slate-100 border border-slate-100 rounded-xl gap-2 text-left w-full">
+            <span
+              class="w-8 h-8 rounded-lg bg-dusty-50 text-brand-dusty flex items-center justify-center text-sm"><i
+                class="fa-solid fa-users-rectangle"></i></span>
+            <span class="text-xs font-bold text-slate-800">Patungan</span>
+          </button>
+          <button data-tab="habits"
+            class="db-tab-trigger-sheet flex flex-col items-start p-3 bg-slate-50 hover:bg-slate-100 border border-slate-100 rounded-xl gap-2 text-left w-full">
+            <span
+              class="w-8 h-8 rounded-lg bg-dusty-50 text-brand-dusty flex items-center justify-center text-sm"><i
+                class="fas fa-calendar-check"></i></span>
+            <span class="text-xs font-bold text-slate-800">Streak Habits</span>
+          </button>
+          <button onclick="logout(); document.getElementById('close-more-sheet').click();"
+            class="flex flex-col items-start p-3 bg-red-50 hover:bg-red-100/80 border border-red-50 rounded-xl gap-2 text-left w-full">
+            <span class="w-8 h-8 rounded-lg bg-red-100 text-red-600 flex items-center justify-center text-sm"><i
+                class="fas fa-sign-out-alt"></i></span>
+            <span class="text-xs font-bold text-red-600">Keluar</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script defer src="app.js"></script>
+
+</body>
+
+</html>

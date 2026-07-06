@@ -1,0 +1,331 @@
+/* 
+   SahabatKos - Premium Custom Style Sheet
+   Designed for premium aesthetics, smooth animations, and glassmorphism.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:root {
+  --primary: #754B4D;
+  /* Plum Wine */
+  --primary-hover: #5E3A3B;
+  /* Darker Plum Wine */
+  --primary-light: #F0E2DE;
+  /* Light Plum Wine */
+  --secondary: #A86A65;
+  /* Copper Rose */
+  --secondary-hover: #915954;
+  /* Teal 800 */
+  --bg-base: #FDFBF7;
+  /* Warm Cream */
+  --text-main: #3B2324;
+  /* Dark Plum */
+  --text-muted: #8C7365;
+  /* Muted Warm Brown-Plum */
+  --border-color: #EADCD0;
+  /* Soft China Doll border */
+
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Keyboard focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #754B4D;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Screen Reader Only Content */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.focus\:not-sr-only:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  padding: inherit;
+  margin: inherit;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #EADCD0;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #AB8882;
+}
+
+/* Glassmorphism Classes */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Dynamic Entrance Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+  contain: layout style paint;
+  will-change: opacity, transform;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulseBorder {
+
+  0%,
+  100% {
+    border-color: rgba(117, 75, 77, 0.4);
+  }
+
+  50% {
+    border-color: rgba(117, 75, 77, 1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  contain: layout style paint;
+  will-change: opacity, transform;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+  contain: layout style paint;
+  will-change: opacity;
+}
+
+.animate-pulse-border {
+  animation: pulseBorder 2s infinite;
+  will-change: border-color;
+}
+
+/* Micro-interactions & Elevate Hover Effect */
+.elevate-hover {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform, box-shadow;
+  contain: layout style paint;
+}
+
+.elevate-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(117, 75, 77, 0.10);
+}
+
+/* Tab Transition Styles */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  contain: layout style paint;
+}
+
+/* Custom Checkbox */
+.custom-checkbox input:checked~.checkmark {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  will-change: background-color, border-color;
+}
+
+.custom-checkbox input:checked~.checkmark::after {
+  display: block;
+}
+
+/* Counter Animation Helper */
+.counter-val {
+  transition: all 2s ease-out;
+}
+
+/* Accordion transition custom adjustments */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0, 1, 0, 1);
+}
+
+.accordion-content.active {
+  max-height: 1000px;
+  transition: max-height 0.3s cubic-bezier(1, 0, 1, 0);
+}
+
+/* Floating Action Button (FAB) or Alert Notifications */
+.toast-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 100;
+  animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Budget cap alert styling */
+.budget-warning {
+  background: linear-gradient(135deg, #fef2f2 0%, #ffe4e6 100%);
+  border-left: 4px solid #ef4444;
+}
+
+/* Floating animation for hero illustration */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.float-animation {
+  animation: float 4s ease-in-out infinite;
+  contain: content;
+  will-change: transform;
+}
+
+/* Box Breathing Animation */
+@keyframes breathingExpand {
+  0%, 100% {
+    transform: scale(1);
+    background-color: rgba(216, 166, 148, 0.2); /* Rosewater light */
+    box-shadow: 0 0 0 0px rgba(216, 166, 148, 0.4);
+  }
+  25% {
+    transform: scale(1.5);
+    background-color: rgba(168, 106, 101, 0.3); /* Copper Rose light */
+    box-shadow: 0 0 0 20px rgba(168, 106, 101, 0.1);
+  }
+  50% {
+    transform: scale(1.5);
+    background-color: rgba(117, 75, 77, 0.35); /* Plum Wine light */
+    box-shadow: 0 0 0 15px rgba(117, 75, 77, 0.15);
+  }
+  75% {
+    transform: scale(1);
+    background-color: rgba(216, 166, 148, 0.2);
+    box-shadow: 0 0 0 0px rgba(216, 166, 148, 0);
+  }
+}
+
+.breathing-circle-active {
+  animation: breathingExpand 16s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  transition: all 0.5s ease;
+  contain: layout style paint;
+  will-change: transform, background-color, box-shadow;
+}
+
+/* Bento grid custom overrides for Gen Z feel */
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.bento-card {
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  contain: layout style paint;
+  will-change: transform, box-shadow, border-color;
+}
+
+.bento-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 12px 24px rgba(117, 75, 77, 0.08);
+  border-color: var(--secondary);
+}
